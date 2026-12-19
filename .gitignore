@@ -1,1 +1,4 @@
-what the hell bro what r u doing bro
+config.py
+__pycache__/
+*.pyc
+.env
